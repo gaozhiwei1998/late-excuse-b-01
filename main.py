@@ -1,6 +1,13 @@
 """Entry for make.fun competition u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab.
 
 Writes one funny late excuse line to /output/entry.txt (gate: 200 characters).
+
+Why this line: three small betrayals stack better than one big
+one. The calendar invite moving itself is the modern ghost story.
+An alarm respecting the new time makes the phone an accomplice.
+The cat on the one employable shirt is the final, furry veto.
+Everyone has met at least two of these culprits. The excuse
+sounds like a morning that genuinely happened to somebody.
 """
 import os
 
